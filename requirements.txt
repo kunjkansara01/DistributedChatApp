@@ -1,0 +1,23 @@
+# Core Server Dependencies
+websockets==11.0.3          # WebSocket server implementation
+python-dotenv==1.0.0        # Environment variable management
+
+# Database Tools (SQLite is built into Python)
+# dataset==1.6.0            # Removed due to conflict with SQLAlchemy 2.x
+sqlalchemy==2.0.23          # ORM support
+
+# Testing Requirements
+pytest==7.4.3               # Test framework
+pytest-asyncio==0.23.5      # Async test support
+coverage==7.3.2             # Test coverage analysis
+
+# Development Tools
+black==23.9.1               # Code formatter
+flake8==6.1.0               # Linter
+mypy==1.5.1                 # Static type checking
+
+# GUI Client Dependencies (Optional)
+pygubu==0.37                # GUI builder (latest compatible version)
+
+# Web Client Dependencies (Reference only - use package.json for JS)
+# websocket-client==1.6.1

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Databases
+chatroom.db
+test_chatroom.db
+*.sqlite3
+
+# OS / Editors
+.DS_Store
+.idea/
+.vscode/
+
+# Builds / Dist
+build/
+dist/
+*.egg-info/
+
